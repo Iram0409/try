@@ -1,0 +1,115 @@
+/* ================= GLOBAL & THEME ================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #7db5b1 !important; /* Squidward Green Background */
+  color: #333;
+}
+
+h1, h2, h3, h4 {
+  color: #2d3436;
+}
+
+section {
+  padding: 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: #2d3436; /* Dark Charcoal Navbar */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+.header-left { display: flex; align-items: center; gap: 15px; }
+
+.logo a {
+  display: flex;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.user-greeting {
+    color: #000000 !important; /* Black Greeting text */
+    background: rgba(255, 255, 255, 0.8);
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Red Logout Button */
+.logout-red-btn {
+    background-color: #ff0000 !important;
+    color: white !important;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid white;
+    transition: 0.3s;
+}
+
+.navbar nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* ================= CONTENT BOXES (ABOUT/REVIEWS) ================= */
+.white-box {
+  background: white !important;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  margin-bottom: 30px;
+  border-top: 6px solid #ff4b2b; /* Krabs Red Accent */
+}
+
+/* ================= FORMS ================= */
+form {
+  max-width: 100%; /* Expanding to fit white-box */
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 15px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+button.send-btn {
+  background: #2d3436;
+  width: 100%;
+  border: none;
+  padding: 15px;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button.send-btn:hover {
+  background: #ff4b2b; /* Turns Krabs Red on hover */
+  transform: translateY(-2px);
+}

@@ -1,0 +1,211 @@
+/* --- RESET & BASE --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* --- NAVIGATION --- */
+.navbar {
+    background-color: #333333;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    position: relative;
+    z-index: 1000;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.login-button {
+    background-color: white;
+    color: #333;
+    padding: 8px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.login-button:hover {
+    background-color: #cccccc;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.nav-links a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+    position: relative;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    /* Layer 1: The Spongebob image (positioned at the top)
+       Layer 2: A gradient that stays transparent for the top 70%, then turns solid white 
+    */
+    background-image: url('spongebob.png'), linear-gradient(to bottom, transparent 70%, #ffffff 70%);
+    /* 'cover' makes the image fill the width, '100% 100%' makes the gradient fill the section */
+    background-size: 100% 70%, 100% 100%; 
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-color: #333; /* Fallback */
+}
+
+.hero-text {
+    flex: 1;
+    color: white;
+    z-index: 2;
+    text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.9);
+    margin-bottom: 100px; /* Moves text up into the image area */
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.main-title {
+    font-size: clamp(40px, 8vw, 80px);
+    font-weight: 800;
+    margin-bottom: 40px;
+    line-height: 1;
+}
+
+.cta-primary {
+    background-color: white;
+    color: black;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    border-radius: 4px;
+}
+
+/* --- SLIDER --- */
+.slider-container {
+    flex: 1.2;
+    position: relative;
+    height: 450px;
+    background-color: #222;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    border-radius: 8px;
+    overflow: hidden;
+    z-index: 2;
+    margin-top: 50px;
+}
+
+.slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slider-controls {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    display: flex;
+}
+
+.slider-controls button {
+    background-color: white;
+    border: 1px solid #eee;
+    padding: 20px 30px;
+    cursor: pointer;
+}
+
+/* --- CATEGORIES --- */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 80px 8%;
+    background-color: white;
+}
+
+.cat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 30px;
+    background: #fdfdfd;
+    border-radius: 10px;
+    border: 1px solid #eee;
+}
+
+/* --- FLOATING ELEMENTS --- */
+.floating-contact {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 100;
+}
+
+.float-btn {
+    width: 60px;
+    height: 60px;
+    background-color: #333;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;
+        height: auto;
+        padding-bottom: 50px;
+    }
+    .hero-text {
+        text-align: center;
+        margin-top: 50px;
+    }
+}

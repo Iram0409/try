@@ -1,0 +1,40 @@
+.tutorial-page {
+    background-color: #fff0f3 !important;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.tutorial-container {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.topic-select {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+#video iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    border: none;
+    margin-bottom: 25px;
+}
+
+.compiler-container {
+    background: #1e1e1e;
+    border: 5px solid white;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-top: 25px;
+}
+
+.editor-flex { display: flex; height: 480px; }
+#code { flex: 1; background: #1e1e1e; color: #fff; padding: 20px; border: none; outline: none; resize: none; font-family: monospace; }
+#output { flex: 1; background: white; border: none; }
+.run-btn { width: 100%; padding: 20px; background: #ff4b2b; color: white; border: none; font-weight: bold; cursor: pointer; }
